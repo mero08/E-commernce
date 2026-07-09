@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-surface: #f9f9fb;
+  --color-background: #f9f9fb;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f3f3f5;
+  --color-surface-container: #edeef0;
+  --color-surface-container-high: #e8e8ea;
+  --color-surface-container-highest: #e2e2e4;
+  --color-on-surface: #1a1c1d;
+  --color-on-surface-variant: #454932;
+  --color-on-background: #1a1c1d;
+  --color-outline: #757960;
+  --color-outline-variant: #c5c9ac;
+  --color-primary: #556500;
+  --color-primary-container: #d9ff00;
+  --color-on-primary-container: #617400;
+  --color-on-primary-fixed: #181e00;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-tertiary-container: #eeeef4;
+  --color-on-tertiary-container: #6a6c71;
+  --color-secondary-container: #e5e2e1;
+  --color-brand-neon: #d9ff00;
+  --color-custom-light-bg: #f9f9fb;
+  --color-custom-light-card: #ffffff;
+  --color-custom-dark-bg: #0f0f11;
+  --color-custom-dark-card: #1a1a1e;
+  --spacing-gutter: 20px;
+  --spacing-margin-edge: 32px;
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 32px;
+  --spacing-base: 4px;
+  --radius-xl: 0.75rem;
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+}
+
+.dark {
+  --color-surface: #0f0f11;
+  --color-background: #0f0f11;
+  --color-surface-container-lowest: #1a1a1e;
+  --color-surface-container-low: #1b1b1d;
+  --color-surface-container: #201f21;
+  --color-surface-container-high: #2a2a2c;
+  --color-surface-container-highest: #353437;
+  --color-on-surface: #e5e1e4;
+  --color-on-surface-variant: #c5c9ac;
+  --color-on-background: #e5e1e4;
+  --color-outline: #8f9378;
+  --color-outline-variant: #454932;
+  --color-primary-container: #cdf200;
+  --color-on-primary-container: #5a6b00;
+  --color-on-primary-fixed: #181e00;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-background);
+  color: var(--color-on-surface);
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  font-feature-settings: 'liga';
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}
+
+.diagonal-stripes {
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(0, 0, 0, 0.1),
+    rgba(0, 0, 0, 0.1) 2px,
+    transparent 2px,
+    transparent 12px
+  );
+}
+
+.dark .diagonal-stripes {
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.08) 2px,
+    transparent 2px,
+    transparent 12px
+  );
+}
+
+.dotted-pattern {
+  background-image: radial-gradient(circle, rgba(0, 0, 0, 0.1) 1.5px, transparent 1.5px);
+  background-size: 8px 8px;
+}
+
+.glass-card {
+  background: #fdfdfd;
+  border: 1px solid #e0e0e6;
+}
+
+.dark .glass-card {
+  background: #1a1a1e;
+  border: 1px solid #27272c;
+}
+
+.glass-card:hover {
+  border-color: #d9ff00;
+  transition: border-color 0.3s ease;
+}
